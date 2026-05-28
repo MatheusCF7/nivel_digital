@@ -1,0 +1,20 @@
+name: nivel_digital
+description: App de nível de bolha usando acelerômetro
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sensors_plus: ^6.0.0  # Pacote para ler acelerômetro
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
